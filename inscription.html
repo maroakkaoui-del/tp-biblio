@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscription</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Formulaire d'inscription</h1>
+<form action="traitement.php" method="post">
+
+    <fieldset>
+        <legend>Informations personnelles</legend>
+
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom"
+        placeholder="Entrez votre nom" required>
+
+        <br><br>
+
+        <label for="email">E-mail :</label>
+        <input type="email" id="email" name="email"
+        placeholder="Entrez votre e-mail" required>
+
+        <br><br>
+
+        <label for="password">Mot de passe :</label>
+        <input type="password" id="password" name="password">
+
+        <br><br>
+
+        <label for="date">Date de naissance :</label>
+        <input type="date" id="date" name="date">
+
+        <br><br>
+
+        <label>Niveau :</label>
+        <br>
+
+        <input type="radio" id="licence" name="niveau" value="Licence">
+        <label for="licence">Licence</label>
+
+        <input type="radio" id="master" name="niveau" value="Master">
+        <label for="master">Master</label>
+
+        <br><br>
+
+        <label for="filiere">Filière :</label>
+
+        <select id="filiere" name="filiere">
+            <option value="informatique">Informatique</option>
+            <option value="economie">Économie</option>
+            <option value="gestion">Gestion</option>
+        </select>
+
+        <br><br>
+
+        <label>Centres d'intérêt :</label>
+        <br>
+
+        <input type="checkbox" id="roman" name="interets[]" value="Roman">
+        <label for="roman">Roman</label>
+
+        <input type="checkbox" id="science" name="interets[]" value="Science">
+        <label for="science">Science</label>
+
+        <input type="checkbox" id="informatique" name="interets[]" value="Informatique">
+        <label for="informatique">Informatique</label>
+
+        <br><br>
+
+        <label for="commentaire">Commentaire :</label>
+        <br>
+
+        <textarea id="commentaire" name="commentaire" rows="4"></textarea>
+
+        <br><br>
+
+        <button type="submit">Envoyer</button>
+
+        <button type="reset">Réinitialiser</button>
+
+    </fieldset>
+
+</form>
+</body>
+</html>
